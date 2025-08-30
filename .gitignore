@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Build artifacts
+*.exe
+outplayed-archiver
+
+# Clips storage
+/archive/
+/clips/
+
+# Logs
+*.log
+
+# Go build cache
+.cache/
+
+# IDE files
+.vscode/
+.idea/
+
